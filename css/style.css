@@ -1896,3 +1896,49 @@ html[data-theme="light"] li {
 html[data-theme="light"] .content-section > h2 {
   color: #1a1025;
 }
+
+
+
+/* ========================================
+   AMAZON E-COMMERCE PROJECT
+======================================== */
+
+.amazon-card {
+    border-color: rgba(192, 132, 252, 0.2);
+}
+
+.amazon-card .project-category {
+    color: #c084fc;
+}
+
+.amazon-card .project-content h3 {
+    color: #ffffff;
+}
+
+.amazon-card .project-tech span {
+    border-color: rgba(192, 132, 252, 0.3);
+    color: #dfc5ff;
+    background: rgba(126, 34, 206, 0.1);
+}
+
+.amazon-card .project-links a {
+    color: #c084fc;
+}
+
+.amazon-card .project-links a:hover {
+    color: #e879f9;
+}
+
+.amazon-card:hover {
+    border-color: #c084fc;
+    box-shadow: 0 15px 35px rgba(147, 51, 234, 0.16);
+}
+
+/* Light theme */
+html[data-theme="light"] .amazon-card .project-content h3 {
+    color: #1a1025;
+}
+
+html[data-theme="light"] .amazon-card .project-category {
+    color: #7135b5;
+}

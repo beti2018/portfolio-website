@@ -1079,406 +1079,241 @@ section {
 }
 
 
-/* =========================
-   DAY 8: CONTACT SECTION
-========================= */
+
+/* =========================================
+   CONTACT SECTION - 3D PURPLE GLOWING ORBS
+========================================= */
 
 .contact-section {
-    position: relative;
+    padding: 90px 20px;
     width: 100%;
-    margin: 0;
-    padding: 100px 24px;
-    background: #050509;
-    color: #f5f3ff;
-    overflow: hidden;
-    scroll-margin-top: calc(var(--header-height) + 20px);
 }
 
 .contact-container {
+    max-width: 1150px;
     width: 100%;
-    max-width: 1100px;
-    margin: 0 auto;
+    margin: auto;
     text-align: center;
 }
 
 .contact-label {
-    margin: 0 0 14px;
-    color: #b794ff;
-    font-size: 0.8rem;
+    color: #c084fc;
+    font-size: 0.85rem;
     font-weight: 700;
     letter-spacing: 3px;
-    text-transform: uppercase;
+    margin-bottom: 10px;
 }
 
 .contact-title {
-    margin: 0 0 20px;
     color: #ffffff;
-    font-size: clamp(2.2rem, 5vw, 3.5rem);
-    font-weight: 800;
-    line-height: 1.2;
+    font-size: clamp(2rem, 4vw, 2.8rem);
+    margin-bottom: 15px;
 }
 
 .contact-title span {
-    color: #a78bfa;
+    color: #c084fc;
 }
 
 .contact-description {
-    max-width: 650px;
-    margin: 0 auto 48px;
-    color: #c4bfd3;
-    font-size: 1rem;
+    max-width: 750px;
+    margin: 0 auto 55px;
+    color: #c9c1d8;
+    font-size: 0.95rem;
     line-height: 1.8;
 }
 
+/* Orb layout */
+
 .contact-grid {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 22px;
-    text-align: left;
+    grid-template-columns: repeat(3, 1fr);
+    justify-items: center;
+    align-items: start;
+    gap: 45px 30px;
+    max-width: 850px;
+    margin: 0 auto;
 }
+
+/* Contact item */
 
 .contact-card {
     display: flex;
-    min-width: 0;
     flex-direction: column;
-    align-items: flex-start;
-    padding: 28px 24px;
-    border: 1px solid #29223d;
-    border-radius: 18px;
-    background: linear-gradient(
-        145deg,
-        #13101e,
-        #09080e
-    );
+    align-items: center;
+    justify-content: flex-start;
+    gap: 10px;
+
+    width: 100%;
+    max-width: 190px;
+    padding: 10px;
+
+    color: #ffffff;
+    text-align: center;
     text-decoration: none;
-    color: #f5f3ff;
-    transition:
-        transform 0.25s ease,
-        border-color 0.25s ease,
-        box-shadow 0.25s ease,
-        background 0.25s ease;
+
+    background: transparent;
+    border: none;
+    border-radius: 15px;
+
+    transition: transform 0.35s ease;
 }
 
-.contact-card:hover {
-    transform: translateY(-6px);
-    border-color: #8b5cf6;
-    background: linear-gradient(
-        145deg,
-        #1b1430,
-        #0b0912
-    );
-    box-shadow: 0 12px 35px rgba(139, 92, 246, 0.14);
-}
-
-.contact-card:focus-visible {
-    outline: 2px solid #c4b5fd;
-    outline-offset: 5px;
-}
+/* Glowing orb */
 
 .contact-icon {
+    position: relative;
+    isolation: isolate;
+
     display: flex;
-    width: 48px;
-    height: 48px;
     align-items: center;
     justify-content: center;
-    margin-bottom: 22px;
-    border: 1px solid #49346f;
-    border-radius: 14px;
-    background: #211636;
-    color: #c4b5fd;
-    font-size: 1.4rem;
+
+    width: 82px;
+    height: 82px;
+    flex-shrink: 0;
+
+    border-radius: 50%;
+    border: 2px solid rgba(220, 190, 255, 0.7);
+
+    background: radial-gradient(
+        circle at 35% 25%,
+        #f3d9ff 0%,
+        #c084fc 28%,
+        #8b35f5 55%,
+        #5714c5 78%,
+        #26065f 100%
+    );
+
+    color: #230b43;
+    font-size: 1.9rem;
     font-weight: 800;
+
+    box-shadow:
+        0 5px 0 #391078,
+        0 9px 15px rgba(91, 33, 182, 0.65),
+        0 0 22px rgba(168, 85, 247, 0.7),
+        inset 0 3px 8px rgba(255, 255, 255, 0.75),
+        inset 0 -7px 12px rgba(65, 12, 135, 0.7);
+
+    transition: all 0.35s ease;
 }
 
+/* Orb highlight */
+
+.contact-icon::before {
+    content: "";
+    position: absolute;
+    top: 9px;
+    left: 15px;
+    width: 30px;
+    height: 15px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.45);
+    filter: blur(7px);
+    z-index: -1;
+}
+
+/* Icon inside orb */
+
+.contact-icon svg {
+    width: 30px;
+    height: 30px;
+    color: #230b43;
+}
+
+/* Contact name */
+
 .contact-card-title {
-    margin-bottom: 9px;
     color: #ffffff;
-    font-size: 1.15rem;
+    font-size: 1rem;
     font-weight: 700;
 }
 
+/* Username and email */
+
 .contact-card-detail {
-    width: 100%;
-    margin-bottom: 22px;
-    color: #bdb5cf;
-    font-size: 0.88rem;
+    color: #c9c1d8;
+    font-size: 0.75rem;
     overflow-wrap: anywhere;
 }
 
+/* Action link */
+
 .contact-card-action {
-    margin-top: auto;
-    color: #c4b5fd;
-    font-size: 0.88rem;
+    color: #c084fc;
+    font-size: 0.75rem;
     font-weight: 600;
 }
 
+/* Hover animation */
+
+.contact-card:hover {
+    transform: translateY(-8px);
+}
+
+.contact-card:hover .contact-icon {
+    transform: scale(1.12) rotate(5deg);
+
+    box-shadow:
+        0 6px 0 #391078,
+        0 12px 22px rgba(91, 33, 182, 0.8),
+        0 0 35px rgba(192, 132, 252, 0.9),
+        inset 0 3px 10px rgba(255, 255, 255, 0.85),
+        inset 0 -7px 12px rgba(65, 12, 135, 0.7);
+}
+
+.contact-card:hover .contact-card-title {
+    color: #d8b4fe;
+}
+
+/* Bottom message */
+
 .contact-note {
-    margin: 40px 0 0;
-    color: #a9a1ba;
+    margin-top: 55px;
+    color: #c9c1d8;
     font-size: 0.9rem;
-    line-height: 1.7;
 }
 
 /* Tablet */
-@media (max-width: 850px) {
+
+@media (max-width: 750px) {
     .contact-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-columns: repeat(2, 1fr);
+        gap: 35px 15px;
     }
 }
 
 /* Mobile */
-@media (max-width: 520px) {
-    .contact-section {
-        padding: 72px 18px;
-    }
 
-    .contact-description {
-        margin-bottom: 32px;
-        font-size: 0.95rem;
+@media (max-width: 420px) {
+    .contact-section {
+        padding: 65px 15px;
     }
 
     .contact-grid {
-        grid-template-columns: 1fr;
-        gap: 16px;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 30px 8px;
     }
 
-    .contact-card {
-        padding: 24px 20px;
-    }
-}
-
-@media (prefers-reduced-motion: reduce) {
-    .contact-card {
-        transition: none;
+    .contact-icon {
+        width: 70px;
+        height: 70px;
+        font-size: 1.6rem;
     }
 
-    .contact-card:hover {
-        transform: none;
+    .contact-icon svg {
+        width: 25px;
+        height: 25px;
     }
-}
 
-/* ========================================
-   DAY 11: THE ROYAL PLATE PROJECT
-======================================== */
+    .contact-card-title {
+        font-size: 0.9rem;
+    }
 
-.royal-plate-card .royal-plate-preview {
-    min-height: 190px;
-    padding: 28px 18px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 14px;
-    overflow: hidden;
-    text-align: center;
-    color: #f7e5b0;
-    background:
-        radial-gradient(ellipse at center, #46331b 0%, transparent 70%),
-        linear-gradient(135deg, #17120b, #080706);
-    border-bottom: 1px solid rgba(212, 175, 94, 0.4);
-}
-
-.royal-plate-card .royal-plate-mark {
-    font-family: Georgia, "Times New Roman", serif;
-    font-size: clamp(1.1rem, 3vw, 1.7rem);
-    font-weight: 700;
-    letter-spacing: 3px;
-}
-
-.royal-plate-card .royal-plate-tagline {
-    color: #d5b979;
-    font-family: Georgia, "Times New Roman", serif;
-    font-size: 0.9rem;
-    font-style: italic;
-    letter-spacing: 1px;
-}
-
-.royal-plate-card .royal-plate-decoration {
-    color: #d5b979;
-    font-size: 1.5rem;
-}
-
-.royal-plate-card .project-category {
-    color: #b794ff;
-    font-size: 0.75rem;
-    font-weight: 700;
-    letter-spacing: 2px;
-}
-
-.royal-plate-card .project-tech {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    margin-top: 18px;
-}
-
-.royal-plate-card .project-tech span {
-    padding: 6px 10px;
-    border: 1px solid rgba(167, 139, 250, 0.3);
-    border-radius: 20px;
-    color: #d8ccff;
-    background: rgba(139, 92, 246, 0.1);
-    font-size: 0.78rem;
-}
-
-.royal-plate-card .project-links {
-    margin-top: 22px;
-}
-
-.royal-plate-card .project-links a {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    color: #c4b5fd;
-    font-weight: 700;
-    text-decoration: none;
-}
-
-.royal-plate-card .project-links a:hover {
-    color: #ffffff;
-}
-
-.royal-plate-card .project-links a:focus-visible {
-    outline: 2px solid #c4b5fd;
-    outline-offset: 5px;
-}
-
-
-/* ============================================
-   HOMEPAGE FIX: PROJECTS SECTION
-============================================ */
-
-/* Match the projects-grid class used in home.html */
-.projects-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 24px;
-  margin-top: 35px;
-  align-items: stretch;
-}
-
-/* Make project cards consistent */
-.projects-grid .project-card {
-  min-width: 0;
-  padding: 0;
-  overflow: hidden;
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  background: linear-gradient(145deg, #130b1d, #09060d);
-}
-
-/* The project preview should fill the card width */
-.project-preview-link {
-  display: block;
-  color: inherit;
-  text-decoration: none;
-}
-
-/* Project content spacing */
-.projects-grid .project-content {
-  padding: 26px;
-}
-
-.projects-grid .project-content h3 {
-  margin: 0 0 12px;
-  color: #fff;
-  font-size: 1.35rem;
-}
-
-.projects-grid .project-content > p:not(.project-category) {
-  margin: 0;
-  color: var(--muted);
-  line-height: 1.8;
-}
-
-/* Technology tags */
-.projects-grid .project-tech {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-top: 20px;
-}
-
-.projects-grid .project-tech span {
-  padding: 6px 10px;
-  border: 1px solid var(--line);
-  border-radius: 20px;
-  color: #dfc5ff;
-  background: rgba(126, 34, 206, 0.1);
-  font-size: 0.8rem;
-}
-
-/* Live Demo link */
-.projects-grid .project-links {
-  margin-top: 22px;
-}
-
-.projects-grid .project-links a {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  color: var(--purple);
-  font-weight: 700;
-  text-decoration: none;
-}
-
-.projects-grid .project-links a:hover {
-  color: var(--pink);
-}
-
-/* ============================================
-   RESPONSIVE PROJECT LAYOUT
-============================================ */
-
-@media (max-width: 760px) {
-  .projects-grid {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
-  .projects-grid .project-content {
-    padding: 22px;
-  }
-}
-
-/* Day 12: Project Preview Image */
-
-.project-image {
-  display: block;
-  width: 100%;
-  height: 250px;
-  object-fit: cover;
-  object-position: center;
-  border-radius: 12px 12px 0 0;
-  transition: transform 0.4s ease;
-}
-
-.project-preview-link {
-  display: block;
-  overflow: hidden;
-}
-
-.project-preview-link:hover .project-image {
-  transform: scale(1.04);
-}
-
-
-.project-links {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 20px;
-  margin-top: 22px;
-}
-
-.project-links a {
-  color: var(--purple);
-  font-weight: 700;
-  text-decoration: none;
-  transition: color 0.3s ease;
-}
-
-.project-links a:hover {
-  color: var(--pink);
+    .contact-card-detail,
+    .contact-card-action {
+        font-size: 0.68rem;
+    }
 }
 
 

@@ -2212,3 +2212,291 @@ html[data-theme="light"] .amazon-card .project-category {
     }
 
 }
+/* CONTACT ICONS AND FORM SIDE BY SIDE */
+
+.contact-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+        "label label"
+        "title title"
+        "description description"
+        "contacts form"
+        "note form";
+    gap: 20px 40px;
+    align-items: start;
+}
+
+/* Heading */
+.contact-label {
+    grid-area: label;
+}
+
+.contact-title {
+    grid-area: title;
+}
+
+.contact-description {
+    grid-area: description;
+}
+
+/* Contact icons - LEFT */
+.contact-grid {
+    grid-area: contacts;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px 15px;
+    width: 100%;
+    margin: 0;
+    justify-items: center;
+}
+
+/* Message form - RIGHT */
+.contact-form-container {
+    grid-area: form;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* Note below contact icons */
+.contact-note {
+    grid-area: note;
+}
+
+/* Tablet and mobile */
+@media (max-width: 800px) {
+    .contact-container {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "label"
+            "title"
+            "description"
+            "contacts"
+            "note"
+            "form";
+    }
+
+    .contact-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .contact-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+/* SMALLER CONTACT SECTION */
+
+.contact-container {
+    grid-template-columns: 0.85fr 1.15fr;
+    column-gap: 25px;
+}
+
+/* Smaller contact icons */
+.contact-grid {
+    gap: 18px 10px;
+}
+
+.contact-card {
+    gap: 5px;
+    max-width: 120px;
+}
+
+.contact-icon {
+    width: 55px;
+    height: 55px;
+    font-size: 1.2rem;
+}
+
+.contact-icon svg {
+    width: 22px;
+    height: 22px;
+}
+
+.contact-card h3 {
+    font-size: 0.85rem;
+}
+
+.contact-card p {
+    font-size: 0.7rem;
+}
+
+/* Smaller message form */
+.contact-form-container {
+    padding: 20px;
+    border-radius: 16px;
+}
+
+.contact-form-heading h3 {
+    font-size: 1.2rem;
+}
+
+.contact-form-container input,
+.contact-form-container textarea {
+    padding: 9px 12px;
+    font-size: 0.85rem;
+}
+
+.contact-form-container textarea {
+    min-height: 100px;
+}
+
+.contact-form-container button {
+    padding: 10px 18px;
+    font-size: 0.85rem;
+}
+
+/* Smaller spacing */
+.contact-description {
+    margin-bottom: 10px;
+}
+
+.contact-note {
+    font-size: 0.8rem;
+}/* =====================================
+   CONTACT SECTION RESPONSIVE DESIGN
+===================================== */
+
+/* Tablet */
+@media (max-width: 800px) {
+
+    .contact-container {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "label"
+            "title"
+            "description"
+            "contacts"
+            "note"
+            "form";
+
+        gap: 20px;
+    }
+
+    .contact-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px 12px;
+        max-width: 550px;
+        margin: 0 auto;
+    }
+
+    .contact-form-container {
+        width: 100%;
+        max-width: 550px;
+        margin: 15px auto 0;
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+
+    .contact-section {
+        padding: 55px 15px;
+    }
+
+    .contact-container {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .contact-title {
+        font-size: 2rem;
+    }
+
+    .contact-description {
+        font-size: 0.85rem;
+        line-height: 1.6;
+    }
+
+    .contact-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px 10px;
+        width: 100%;
+    }
+
+    .contact-card {
+        width: 100%;
+        max-width: none;
+    }
+
+    .contact-icon {
+        width: 50px;
+        height: 50px;
+        font-size: 1.1rem;
+    }
+
+    .contact-icon svg {
+        width: 20px;
+        height: 20px;
+    }
+
+    .contact-card h3 {
+        font-size: 0.8rem;
+    }
+
+    .contact-card p {
+        font-size: 0.7rem;
+        overflow-wrap: anywhere;
+    }
+
+    .contact-note {
+        font-size: 0.75rem;
+        line-height: 1.6;
+    }
+
+    .contact-form-container {
+        width: 100%;
+        padding: 18px 14px;
+        margin: 10px auto 0;
+        box-sizing: border-box;
+    }
+
+    .contact-form-heading h3 {
+        font-size: 1.15rem;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .contact-form-container input,
+    .contact-form-container textarea {
+        width: 100%;
+        box-sizing: border-box;
+        font-size: 0.85rem;
+    }
+
+    .contact-form-container button {
+        width: 100%;
+    }
+}
+
+/* Very small phones */
+@media (max-width: 360px) {
+
+    .contact-section {
+        padding: 40px 10px;
+    }
+
+    .contact-title {
+        font-size: 1.7rem;
+    }
+
+    .contact-grid {
+        gap: 15px 5px;
+    }
+
+    .contact-icon {
+        width: 45px;
+        height: 45px;
+    }
+
+    .contact-form-container {
+        padding: 15px 10px;
+    }
+}

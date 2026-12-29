@@ -2212,58 +2212,10 @@ html[data-theme="light"] .amazon-card .project-category {
     }
 
 }
-/* CONTACT ICONS AND FORM SIDE BY SIDE */
 
-.contact-container {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    grid-template-areas:
-        "label label"
-        "title title"
-        "description description"
-        "contacts form"
-        "note form";
-    gap: 20px 40px;
-    align-items: start;
-}
 
-/* Heading */
-.contact-label {
-    grid-area: label;
-}
 
-.contact-title {
-    grid-area: title;
-}
 
-.contact-description {
-    grid-area: description;
-}
-
-/* Contact icons - LEFT */
-.contact-grid {
-    grid-area: contacts;
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 25px 15px;
-    width: 100%;
-    margin: 0;
-    justify-items: center;
-}
-
-/* Message form - RIGHT */
-.contact-form-container {
-    grid-area: form;
-    width: 100%;
-    max-width: none;
-    margin: 0;
-    box-sizing: border-box;
-}
-
-/* Note below contact icons */
-.contact-note {
-    grid-area: note;
-}
 
 /* Tablet and mobile */
 @media (max-width: 800px) {
